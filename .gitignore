@@ -1,0 +1,16 @@
+node_modules
+dist
+*.local
+.env
+.env.*
+
+# Build artifacts
+*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
